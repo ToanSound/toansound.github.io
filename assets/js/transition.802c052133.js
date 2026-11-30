@@ -1,0 +1,1 @@
+window.addEventListener("pagereveal",(e)=>{const vt=e.viewTransition;if(!vt)return;const r=document.documentElement;const fin=()=>setTimeout(()=>r.classList.remove("vt-arrive"),650);r.classList.add("vt-arrive");vt.ready.catch(()=>{});vt.finished.then(fin,fin);});
