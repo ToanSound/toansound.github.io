@@ -2,38 +2,50 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://toansound.com/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>1.0</priority>
     <image:image><image:loc>https://toansound.com/assets/img/top_roar.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_shin.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_ginza.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_shin_part2.webp</image:loc></image:image>
+    <image:image><image:loc>https://toansound.com/assets/img/top_godzilla_collab.webp</image:loc></image:image>
+    <image:image><image:loc>https://toansound.com/assets/img/top_zelda.webp</image:loc></image:image>
+    <image:image><image:loc>https://toansound.com/assets/img/top_jinx.webp</image:loc></image:image>
+    <image:image><image:loc>https://toansound.com/assets/img/top_fiddlesticks.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_thor_doom.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_spiderman_hulk.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_optimus_part1.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_optimus_part2.webp</image:loc></image:image>
-    <image:image><image:loc>https://toansound.com/assets/img/top_zelda.webp</image:loc></image:image>
-    <image:image><image:loc>https://toansound.com/assets/img/top_jinx.webp</image:loc></image:image>
-    <image:image><image:loc>https://toansound.com/assets/img/top_fiddlesticks.webp</image:loc></image:image>
+    <image:image><image:loc>https://toansound.com/assets/img/top_fire_force.webp</image:loc></image:image>
+    <image:image><image:loc>https://toansound.com/assets/img/top_resonance.webp</image:loc></image:image>
+    <image:image><image:loc>https://toansound.com/assets/img/top_innerbloom.webp</image:loc></image:image>
+    <image:image><image:loc>https://toansound.com/assets/img/top_levels.webp</image:loc></image:image>
+    <image:image><image:loc>https://toansound.com/assets/img/top_the_veldt_chords.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/work/cyprien.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/studio_console.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/studio_mix.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://toansound.com/scratch.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.9</priority>
     <image:image><image:loc>https://toansound.com/assets/img/top_roar.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_shin.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_ginza.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_shin_part2.webp</image:loc></image:image>
+    <image:image><image:loc>https://toansound.com/assets/img/top_godzilla_collab.webp</image:loc></image:image>
+    <image:image><image:loc>https://toansound.com/assets/img/top_zelda.webp</image:loc></image:image>
+    <image:image><image:loc>https://toansound.com/assets/img/top_jinx.webp</image:loc></image:image>
+    <image:image><image:loc>https://toansound.com/assets/img/top_fiddlesticks.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_thor_doom.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_spiderman_hulk.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_optimus_part1.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_optimus_part2.webp</image:loc></image:image>
-    <image:image><image:loc>https://toansound.com/assets/img/top_zelda.webp</image:loc></image:image>
-    <image:image><image:loc>https://toansound.com/assets/img/top_jinx.webp</image:loc></image:image>
-    <image:image><image:loc>https://toansound.com/assets/img/top_fiddlesticks.webp</image:loc></image:image>
+    <image:image><image:loc>https://toansound.com/assets/img/top_fire_force.webp</image:loc></image:image>
+    <image:image><image:loc>https://toansound.com/assets/img/top_resonance.webp</image:loc></image:image>
+    <image:image><image:loc>https://toansound.com/assets/img/top_innerbloom.webp</image:loc></image:image>
+    <image:image><image:loc>https://toansound.com/assets/img/top_levels.webp</image:loc></image:image>
+    <image:image><image:loc>https://toansound.com/assets/img/top_the_veldt_chords.webp</image:loc></image:image>
     <video:video>
       <video:thumbnail_loc>https://toansound.com/assets/img/top_roar.webp</video:thumbnail_loc>
       <video:title>Godzilla’s roar, made from scratch</video:title>
@@ -65,6 +77,38 @@
       <video:player_loc>https://www.youtube-nocookie.com/embed/yoopMiCKzTU</video:player_loc>
       <video:duration>30</video:duration>
       <video:publication_date>2026-11-15T16:56:00+01:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://toansound.com/assets/img/top_godzilla_collab.webp</video:thumbnail_loc>
+      <video:title>Godzilla’s roar, the collab, made from scratch</video:title>
+      <video:description>SCRATCH sound design video by Toan Sound: Godzilla’s roar, the collab, every sound rebuilt with everyday objects (3 sound designers, 1 roar). Dry first, then with FX.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/LIikoSZyW58</video:player_loc>
+      <video:duration>37</video:duration>
+      <video:publication_date>2026-12-14T19:32:00+01:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://toansound.com/assets/img/top_zelda.webp</video:thumbnail_loc>
+      <video:title>Zelda’s treasure chest, made from scratch</video:title>
+      <video:description>SCRATCH sound design video by Toan Sound: Zelda’s treasure chest, every sound rebuilt with everyday objects (chains, a stool, a piano). Dry first, then with FX.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/f83i0l44GUc</video:player_loc>
+      <video:duration>35</video:duration>
+      <video:publication_date>2026-11-08T18:56:00+01:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://toansound.com/assets/img/top_jinx.webp</video:thumbnail_loc>
+      <video:title>Jinx’s zap, made from scratch</video:title>
+      <video:description>SCRATCH sound design video by Toan Sound: Jinx’s zap, every sound rebuilt with everyday objects (paper, glass, keys, a tape measure). Dry first, then with FX.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/lNjywrFyMRc</video:player_loc>
+      <video:duration>19</video:duration>
+      <video:publication_date>2026-11-03T20:14:00+01:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://toansound.com/assets/img/top_fiddlesticks.webp</video:thumbnail_loc>
+      <video:title>Fiddlesticks, made from scratch</video:title>
+      <video:description>SCRATCH sound design video by Toan Sound: Fiddlesticks, every sound rebuilt with everyday objects (forks, a voice, synths). Dry first, then with FX.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/PBD9C0jeCl8</video:player_loc>
+      <video:duration>37</video:duration>
+      <video:publication_date>2026-11-01T17:00:00+01:00</video:publication_date>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://toansound.com/assets/img/top_thor_doom.webp</video:thumbnail_loc>
@@ -99,33 +143,49 @@
       <video:publication_date>2026-11-20T18:00:00+01:00</video:publication_date>
     </video:video>
     <video:video>
-      <video:thumbnail_loc>https://toansound.com/assets/img/top_zelda.webp</video:thumbnail_loc>
-      <video:title>Zelda’s treasure chest, made from scratch</video:title>
-      <video:description>SCRATCH sound design video by Toan Sound: Zelda’s treasure chest, every sound rebuilt with everyday objects (chains, a stool, a piano). Dry first, then with FX.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/f83i0l44GUc</video:player_loc>
-      <video:duration>35</video:duration>
-      <video:publication_date>2026-11-08T18:56:00+01:00</video:publication_date>
+      <video:thumbnail_loc>https://toansound.com/assets/img/top_fire_force.webp</video:thumbnail_loc>
+      <video:title>Fire Force: Shinra vs Burns, made from scratch</video:title>
+      <video:description>SCRATCH sound design video by Toan Sound: Fire Force: Shinra vs Burns, every sound rebuilt with everyday objects (blue and orange fire, no music, pure sound design). Dry first, then with FX.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/DmPDsJxDuvI</video:player_loc>
+      <video:duration>13</video:duration>
+      <video:publication_date>2026-12-05T17:25:00+01:00</video:publication_date>
     </video:video>
     <video:video>
-      <video:thumbnail_loc>https://toansound.com/assets/img/top_jinx.webp</video:thumbnail_loc>
-      <video:title>Jinx’s zap, made from scratch</video:title>
-      <video:description>SCRATCH sound design video by Toan Sound: Jinx’s zap, every sound rebuilt with everyday objects (paper, glass, keys, a tape measure). Dry first, then with FX.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/lNjywrFyMRc</video:player_loc>
-      <video:duration>19</video:duration>
-      <video:publication_date>2026-11-03T20:14:00+01:00</video:publication_date>
+      <video:thumbnail_loc>https://toansound.com/assets/img/top_resonance.webp</video:thumbnail_loc>
+      <video:title>Resonance by HOME, made from scratch</video:title>
+      <video:description>SCRATCH Music video by Toan Sound: Resonance by HOME, rebuilt from scratch in FL Studio (the synth, rebuilt in Serum, dry then wet).</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/Ys8hnQaphpU</video:player_loc>
+      <video:duration>23</video:duration>
+      <video:publication_date>2026-11-29T01:20:00+01:00</video:publication_date>
     </video:video>
     <video:video>
-      <video:thumbnail_loc>https://toansound.com/assets/img/top_fiddlesticks.webp</video:thumbnail_loc>
-      <video:title>Fiddlesticks, made from scratch</video:title>
-      <video:description>SCRATCH sound design video by Toan Sound: Fiddlesticks, every sound rebuilt with everyday objects (forks, a voice, synths). Dry first, then with FX.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/PBD9C0jeCl8</video:player_loc>
-      <video:duration>37</video:duration>
-      <video:publication_date>2026-11-01T17:00:00+01:00</video:publication_date>
+      <video:thumbnail_loc>https://toansound.com/assets/img/top_innerbloom.webp</video:thumbnail_loc>
+      <video:title>Innerbloom by RÜFÜS DU SOL, made from scratch</video:title>
+      <video:description>SCRATCH Music video by Toan Sound: Innerbloom by RÜFÜS DU SOL, rebuilt from scratch in FL Studio (lead, chords and arp, all in Serum).</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/_M59c6b3Lco</video:player_loc>
+      <video:duration>59</video:duration>
+      <video:publication_date>2026-12-06T20:02:00+01:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://toansound.com/assets/img/top_levels.webp</video:thumbnail_loc>
+      <video:title>Levels by Avicii, made from scratch</video:title>
+      <video:description>SCRATCH Music video by Toan Sound: Levels by Avicii, rebuilt from scratch in FL Studio (seven chord layers, melody, bass and drums).</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/jg8ULUs37Nw</video:player_loc>
+      <video:duration>59</video:duration>
+      <video:publication_date>2026-12-12T19:04:00+01:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://toansound.com/assets/img/top_the_veldt_chords.webp</video:thumbnail_loc>
+      <video:title>The Veldt by deadmau5, made from scratch</video:title>
+      <video:description>SCRATCH Music video by Toan Sound: The Veldt by deadmau5, rebuilt from scratch in FL Studio (the full chord progression, in Serum).</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/q9IOvUry640</video:player_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-10T19:57:00+01:00</video:publication_date>
     </video:video>
   </url>
   <url>
     <loc>https://toansound.com/work.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.9</priority>
     <image:image><image:loc>https://toansound.com/assets/img/work/cyprien.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/work/rolex.webp</image:loc></image:image>
@@ -266,7 +326,7 @@
   </url>
   <url>
     <loc>https://toansound.com/scratch-godzilla-minus-zero-roar-sound.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
     <image:image><image:loc>https://toansound.com/assets/img/top_roar.webp</image:loc></image:image>
     <video:video>
@@ -280,7 +340,7 @@
   </url>
   <url>
     <loc>https://toansound.com/scratch-godzilla-minus-one-atomic-breath-sound.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
     <image:image><image:loc>https://toansound.com/assets/img/top_ginza.webp</image:loc></image:image>
     <video:video>
@@ -294,7 +354,7 @@
   </url>
   <url>
     <loc>https://toansound.com/scratch-shin-godzilla-atomic-breath-part-1.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
     <image:image><image:loc>https://toansound.com/assets/img/top_shin.webp</image:loc></image:image>
     <video:video>
