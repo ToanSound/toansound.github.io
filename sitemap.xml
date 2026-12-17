@@ -9,13 +9,13 @@
     <image:image><image:loc>https://toansound.com/assets/img/top_ginza.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_shin_part2.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_godzilla_collab.webp</image:loc></image:image>
+    <image:image><image:loc>https://toansound.com/assets/img/top_optimus_part1.webp</image:loc></image:image>
+    <image:image><image:loc>https://toansound.com/assets/img/top_optimus_part2.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_zelda.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_jinx.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_fiddlesticks.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_thor_doom.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_spiderman_hulk.webp</image:loc></image:image>
-    <image:image><image:loc>https://toansound.com/assets/img/top_optimus_part1.webp</image:loc></image:image>
-    <image:image><image:loc>https://toansound.com/assets/img/top_optimus_part2.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_fire_force.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_resonance.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_innerbloom.webp</image:loc></image:image>
@@ -34,13 +34,13 @@
     <image:image><image:loc>https://toansound.com/assets/img/top_ginza.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_shin_part2.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_godzilla_collab.webp</image:loc></image:image>
+    <image:image><image:loc>https://toansound.com/assets/img/top_optimus_part1.webp</image:loc></image:image>
+    <image:image><image:loc>https://toansound.com/assets/img/top_optimus_part2.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_zelda.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_jinx.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_fiddlesticks.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_thor_doom.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_spiderman_hulk.webp</image:loc></image:image>
-    <image:image><image:loc>https://toansound.com/assets/img/top_optimus_part1.webp</image:loc></image:image>
-    <image:image><image:loc>https://toansound.com/assets/img/top_optimus_part2.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_fire_force.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_resonance.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_innerbloom.webp</image:loc></image:image>
@@ -87,6 +87,22 @@
       <video:publication_date>2026-12-14T19:32:00+01:00</video:publication_date>
     </video:video>
     <video:video>
+      <video:thumbnail_loc>https://toansound.com/assets/img/top_optimus_part1.webp</video:thumbnail_loc>
+      <video:title>Optimus Prime’s transformation, made from scratch</video:title>
+      <video:description>SCRATCH sound design video by Toan Sound: Optimus Prime’s transformation, every sound rebuilt with everyday objects (chains, a cutter, a wooden board, a pipe). Dry first, then with FX.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/ssTrqPpAilM</video:player_loc>
+      <video:duration>16</video:duration>
+      <video:publication_date>2026-11-19T18:19:00+01:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://toansound.com/assets/img/top_optimus_part2.webp</video:thumbnail_loc>
+      <video:title>Optimus Prime’s transformation, Part 2, made from scratch</video:title>
+      <video:description>SCRATCH sound design video by Toan Sound: Optimus Prime’s transformation, Part 2, every sound rebuilt with everyday objects (a cutter, a pipe, a wooden board). Dry first, then with FX.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/4mhO5ChpKn8</video:player_loc>
+      <video:duration>14</video:duration>
+      <video:publication_date>2026-11-20T18:00:00+01:00</video:publication_date>
+    </video:video>
+    <video:video>
       <video:thumbnail_loc>https://toansound.com/assets/img/top_zelda.webp</video:thumbnail_loc>
       <video:title>Zelda’s treasure chest, made from scratch</video:title>
       <video:description>SCRATCH sound design video by Toan Sound: Zelda’s treasure chest, every sound rebuilt with everyday objects (chains, a stool, a piano). Dry first, then with FX.</video:description>
@@ -125,22 +141,6 @@
       <video:player_loc>https://www.youtube-nocookie.com/embed/3gTcEp_QH0g</video:player_loc>
       <video:duration>28</video:duration>
       <video:publication_date>2026-11-22T20:35:00+01:00</video:publication_date>
-    </video:video>
-    <video:video>
-      <video:thumbnail_loc>https://toansound.com/assets/img/top_optimus_part1.webp</video:thumbnail_loc>
-      <video:title>Optimus Prime’s transformation, made from scratch</video:title>
-      <video:description>SCRATCH sound design video by Toan Sound: Optimus Prime’s transformation, every sound rebuilt with everyday objects (chains, a cutter, a wooden board, a pipe). Dry first, then with FX.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/ssTrqPpAilM</video:player_loc>
-      <video:duration>16</video:duration>
-      <video:publication_date>2026-11-19T18:19:00+01:00</video:publication_date>
-    </video:video>
-    <video:video>
-      <video:thumbnail_loc>https://toansound.com/assets/img/top_optimus_part2.webp</video:thumbnail_loc>
-      <video:title>Optimus Prime’s transformation, Part 2, made from scratch</video:title>
-      <video:description>SCRATCH sound design video by Toan Sound: Optimus Prime’s transformation, Part 2, every sound rebuilt with everyday objects (a cutter, a pipe, a wooden board). Dry first, then with FX.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/4mhO5ChpKn8</video:player_loc>
-      <video:duration>14</video:duration>
-      <video:publication_date>2026-11-20T18:00:00+01:00</video:publication_date>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://toansound.com/assets/img/top_fire_force.webp</video:thumbnail_loc>
