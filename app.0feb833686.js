@@ -21,4 +21,5 @@ kit.addEventListener("submit",(e)=>{const note=kit.querySelector(".note");if(!ki
 if(!url||local){e.preventDefault();say(note,url?"(Local test, nothing sent) "+kit.dataset.ok:"The free kit is coming very soon. Check back in a few days!");return;}
 kit.action=url;});}
 const askType=new URLSearchParams(location.search).get("type");const ct=document.getElementById("c-type");if(askType&&ct&&[...ct.options].some((o)=>o.text===askType))ct.value=askType;const typeSelect=document.getElementById("c-type");document.querySelectorAll("[data-type]").forEach((a)=>
-a.addEventListener("click",()=>{if(typeSelect)typeSelect.value=a.dataset.type;}));})();
+a.addEventListener("click",()=>{if(typeSelect)typeSelect.value=a.dataset.type;}));document.querySelectorAll("[data-copy]").forEach((b)=>{const code=document.getElementById(b.dataset.copy),etat=b.closest(".plug").querySelector(".plug__etat");let t=0;const dire=(court,long)=>{b.textContent=court;etat.textContent=long;clearTimeout(t);t=setTimeout(()=>{b.textContent="Copy";etat.textContent="";},2500);};const choisir=()=>{getSelection().selectAllChildren(code);dire("Selected","Code selected, copy it now.");};b.addEventListener("click",()=>{if(!navigator.clipboard){choisir();return;}
+navigator.clipboard.writeText(code.textContent).then(()=>dire("Copied","Code copied."),choisir);});});})();
