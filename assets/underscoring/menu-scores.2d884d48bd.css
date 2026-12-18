@@ -1,0 +1,1 @@
+@media (max-width:480px){.nav__links li:nth-child(4){display:revert}.nav__links li:has(> a[href="shop.html"]){display:none}}@media (max-width:639px){.nav__links li:has(> a[href="shop.html"]),.nav__links li:has(> a[href="scores.html"]){display:none}}
