@@ -49,6 +49,14 @@
     <image:image><image:loc>https://toansound.com/assets/img/top_levels.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_the_veldt_chords.webp</image:loc></image:image>
     <video:video>
+      <video:thumbnail_loc>https://toansound.com/assets/img/top_dune.webp</video:thumbnail_loc>
+      <video:title>Dune’s sandworm, made from scratch</video:title>
+      <video:description>SCRATCH sound design video by Toan Sound: Dune’s sandworm, every sound rebuilt with everyday objects (rice and my voice). Dry first, then with FX.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/pKbZiWWQIBQ</video:player_loc>
+      <video:duration>45</video:duration>
+      <video:publication_date>2026-12-20T18:14:00+01:00</video:publication_date>
+    </video:video>
+    <video:video>
       <video:thumbnail_loc>https://toansound.com/assets/img/top_roar.webp</video:thumbnail_loc>
       <video:title>Godzilla’s roar, made from scratch</video:title>
       <video:description>SCRATCH sound design video by Toan Sound: Godzilla’s roar, every sound rebuilt with everyday objects (a balloon and my voice). Dry first, then with FX.</video:description>
@@ -390,6 +398,14 @@
     <lastmod>2026-12-20</lastmod>
     <priority>0.6</priority>
     <image:image><image:loc>https://toansound.com/assets/img/top_dune.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://toansound.com/assets/img/top_dune.webp</video:thumbnail_loc>
+      <video:title>Dune&apos;s sandworm, made from scratch</video:title>
+      <video:description>The three sandworms of Dune: Part Two, with their sound rebuilt from scratch: rice, a voice and one Atrium plugin on each worm. See how it was made.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/pKbZiWWQIBQ</video:player_loc>
+      <video:duration>45</video:duration>
+      <video:publication_date>2026-12-20T18:14:00+01:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://toansound.com/legal.html</loc>
