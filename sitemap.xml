@@ -2,9 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://toansound.com/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <priority>1.0</priority>
     <image:image><image:loc>https://toansound.com/assets/img/top_dune.webp</image:loc></image:image>
+    <image:image><image:loc>https://toansound.com/assets/img/work/mokunin.webp</image:loc></image:image>
+    <image:image><image:loc>https://toansound.com/assets/img/work/ice.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_roar.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_shin.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_ginza.webp</image:loc></image:image>
@@ -195,17 +197,17 @@
   </url>
   <url>
     <loc>https://toansound.com/work.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <priority>0.9</priority>
+    <image:image><image:loc>https://toansound.com/assets/img/work/mokunin.webp</image:loc></image:image>
+    <image:image><image:loc>https://toansound.com/assets/img/work/ice.webp</image:loc></image:image>
+    <image:image><image:loc>https://toansound.com/assets/img/work/roues.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/work/cyprien.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/work/rolex.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/work/betclic.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/work/escp.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/work/pascal.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/work/changan.webp</image:loc></image:image>
-    <image:image><image:loc>https://toansound.com/assets/img/work/mokunin.webp</image:loc></image:image>
-    <image:image><image:loc>https://toansound.com/assets/img/work/ice.webp</image:loc></image:image>
-    <image:image><image:loc>https://toansound.com/assets/img/work/roues.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_roar.webp</image:loc></image:image>
     <video:video>
       <video:thumbnail_loc>https://toansound.com/assets/img/work/changan.webp</video:thumbnail_loc>
@@ -249,7 +251,7 @@
   </url>
   <url>
     <loc>https://toansound.com/mixing.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
