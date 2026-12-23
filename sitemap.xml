@@ -33,13 +33,13 @@
     <loc>https://toansound.com/scratch.html</loc>
     <lastmod>2026-12-23</lastmod>
     <priority>0.9</priority>
+    <image:image><image:loc>https://toansound.com/assets/img/top_godzilla_breakdown.webp</image:loc></image:image>
+    <image:image><image:loc>https://toansound.com/assets/img/top_godzilla_collab.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_dune.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_roar.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_shin.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_ginza.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_shin_part2.webp</image:loc></image:image>
-    <image:image><image:loc>https://toansound.com/assets/img/top_godzilla_breakdown.webp</image:loc></image:image>
-    <image:image><image:loc>https://toansound.com/assets/img/top_godzilla_collab.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_optimus_part1.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_optimus_part2.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_zelda.webp</image:loc></image:image>
@@ -52,6 +52,22 @@
     <image:image><image:loc>https://toansound.com/assets/img/top_innerbloom.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_levels.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_the_veldt_chords.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://toansound.com/assets/img/top_godzilla_breakdown.webp</video:thumbnail_loc>
+      <video:title>Godzilla’s roar, the breakdown, made from scratch</video:title>
+      <video:description>SCRATCH sound design video by Toan Sound: Godzilla’s roar, the breakdown, every sound rebuilt with everyday objects (two balloons and my voice). Dry first, then with FX.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/2MG4xMcJ9T4</video:player_loc>
+      <video:duration>29</video:duration>
+      <video:publication_date>2026-12-22T18:09:00+01:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://toansound.com/assets/img/top_godzilla_collab.webp</video:thumbnail_loc>
+      <video:title>Godzilla’s roar, the collab, made from scratch</video:title>
+      <video:description>SCRATCH sound design video by Toan Sound: Godzilla’s roar, the collab, every sound rebuilt with everyday objects (3 sound designers, 1 roar). Dry first, then with FX.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/LIikoSZyW58</video:player_loc>
+      <video:duration>37</video:duration>
+      <video:publication_date>2026-12-14T19:32:00+01:00</video:publication_date>
+    </video:video>
     <video:video>
       <video:thumbnail_loc>https://toansound.com/assets/img/top_dune.webp</video:thumbnail_loc>
       <video:title>Dune’s sandworm, made from scratch</video:title>
@@ -91,22 +107,6 @@
       <video:player_loc>https://www.youtube-nocookie.com/embed/yoopMiCKzTU</video:player_loc>
       <video:duration>30</video:duration>
       <video:publication_date>2026-11-15T16:56:00+01:00</video:publication_date>
-    </video:video>
-    <video:video>
-      <video:thumbnail_loc>https://toansound.com/assets/img/top_godzilla_breakdown.webp</video:thumbnail_loc>
-      <video:title>Godzilla’s roar, the breakdown, made from scratch</video:title>
-      <video:description>SCRATCH sound design video by Toan Sound: Godzilla’s roar, the breakdown, every sound rebuilt with everyday objects (two balloons and my voice). Dry first, then with FX.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/2MG4xMcJ9T4</video:player_loc>
-      <video:duration>29</video:duration>
-      <video:publication_date>2026-12-22T18:09:00+01:00</video:publication_date>
-    </video:video>
-    <video:video>
-      <video:thumbnail_loc>https://toansound.com/assets/img/top_godzilla_collab.webp</video:thumbnail_loc>
-      <video:title>Godzilla’s roar, the collab, made from scratch</video:title>
-      <video:description>SCRATCH sound design video by Toan Sound: Godzilla’s roar, the collab, every sound rebuilt with everyday objects (3 sound designers, 1 roar). Dry first, then with FX.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/LIikoSZyW58</video:player_loc>
-      <video:duration>37</video:duration>
-      <video:publication_date>2026-12-14T19:32:00+01:00</video:publication_date>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://toansound.com/assets/img/top_optimus_part1.webp</video:thumbnail_loc>
