@@ -29,8 +29,10 @@
   </url>
   <url>
     <loc>https://toansound.com/scratch.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <priority>0.9</priority>
+    <image:image><image:loc>https://toansound.com/assets/img/monde_film.webp</image:loc></image:image>
+    <image:image><image:loc>https://toansound.com/assets/img/monde_music.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_godzilla_breakdown.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_godzilla_collab.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_dune.webp</image:loc></image:image>
@@ -46,6 +48,11 @@
     <image:image><image:loc>https://toansound.com/assets/img/top_thor_doom.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_spiderman_hulk.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_fire_force.webp</image:loc></image:image>
+    <image:image><image:loc>https://toansound.com/assets/img/top_synth_levels.webp</image:loc></image:image>
+    <image:image><image:loc>https://toansound.com/assets/img/top_synth_resonance.webp</image:loc></image:image>
+    <image:image><image:loc>https://toansound.com/assets/img/top_synth_the_veldt.webp</image:loc></image:image>
+    <image:image><image:loc>https://toansound.com/assets/img/top_synth_innerbloom.webp</image:loc></image:image>
+    <image:image><image:loc>https://toansound.com/assets/img/top_synth_it_aint_me.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_resonance.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_innerbloom.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_levels.webp</image:loc></image:image>
@@ -169,6 +176,22 @@
       <video:player_loc>https://www.youtube-nocookie.com/embed/DmPDsJxDuvI</video:player_loc>
       <video:duration>13</video:duration>
       <video:publication_date>2026-12-05T17:25:00+01:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://toansound.com/assets/img/top_synth_levels.webp</video:thumbnail_loc>
+      <video:title>Levels by Avicii, played on a synth</video:title>
+      <video:description>Music video by Toan Sound: Levels by Avicii, rebuilt from scratch in FL Studio and played note by note on an animated synth.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/ACmitXcW6Kw</video:player_loc>
+      <video:duration>44</video:duration>
+      <video:publication_date>2026-12-25T17:21:00+01:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://toansound.com/assets/img/top_synth_resonance.webp</video:thumbnail_loc>
+      <video:title>Resonance by HOME, played on a synth</video:title>
+      <video:description>Music video by Toan Sound: Resonance by HOME, rebuilt from scratch in FL Studio and played note by note on an animated synth.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/Erx4suF7sQY</video:player_loc>
+      <video:duration>45</video:duration>
+      <video:publication_date>2026-12-26T18:00:00+01:00</video:publication_date>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://toansound.com/assets/img/top_resonance.webp</video:thumbnail_loc>
