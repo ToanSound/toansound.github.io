@@ -29,7 +29,7 @@
   </url>
   <url>
     <loc>https://toansound.com/scratch.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.9</priority>
     <image:image><image:loc>https://toansound.com/assets/img/monde_film.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/monde_music.webp</image:loc></image:image>
@@ -192,6 +192,22 @@
       <video:player_loc>https://www.youtube-nocookie.com/embed/Erx4suF7sQY</video:player_loc>
       <video:duration>45</video:duration>
       <video:publication_date>2026-12-26T18:00:00+01:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://toansound.com/assets/img/top_synth_the_veldt.webp</video:thumbnail_loc>
+      <video:title>The Veldt by deadmau5, played on a synth</video:title>
+      <video:description>Music video by Toan Sound: The Veldt by deadmau5, rebuilt from scratch in FL Studio and played note by note on an animated synth.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/YStdUUXyMH8</video:player_loc>
+      <video:duration>38</video:duration>
+      <video:publication_date>2026-12-27T18:00:00+01:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://toansound.com/assets/img/top_synth_innerbloom.webp</video:thumbnail_loc>
+      <video:title>Innerbloom by RÜFÜS DU SOL, played on a synth</video:title>
+      <video:description>Music video by Toan Sound: Innerbloom by RÜFÜS DU SOL, rebuilt from scratch in FL Studio and played note by note on an animated synth.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/GwAaYkJuo7g</video:player_loc>
+      <video:duration>34</video:duration>
+      <video:publication_date>2026-12-27T18:00:00+01:00</video:publication_date>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://toansound.com/assets/img/top_resonance.webp</video:thumbnail_loc>
