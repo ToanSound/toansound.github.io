@@ -53,6 +53,7 @@
     <image:image><image:loc>https://toansound.com/assets/img/top_synth_levels.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_synth_resonance.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_synth_the_veldt.webp</image:loc></image:image>
+    <image:image><image:loc>https://toansound.com/assets/img/top_synth_faded.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_resonance.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_innerbloom.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_levels.webp</image:loc></image:image>
@@ -218,6 +219,14 @@
       <video:publication_date>2026-12-27T18:00:00+01:00</video:publication_date>
     </video:video>
     <video:video>
+      <video:thumbnail_loc>https://toansound.com/assets/img/top_synth_faded.webp</video:thumbnail_loc>
+      <video:title>Faded by Alan Walker, played on a synth</video:title>
+      <video:description>Music video by Toan Sound: Faded by Alan Walker, rebuilt from scratch in FL Studio and played note by note on an animated synth.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/QSF100aPW-A</video:player_loc>
+      <video:duration>59</video:duration>
+      <video:publication_date>2027-01-01T18:07:00+01:00</video:publication_date>
+    </video:video>
+    <video:video>
       <video:thumbnail_loc>https://toansound.com/assets/img/top_resonance.webp</video:thumbnail_loc>
       <video:title>Resonance by HOME, made from scratch</video:title>
       <video:description>SCRATCH Music video by Toan Sound: Resonance by HOME, rebuilt from scratch in FL Studio (the synth, rebuilt in Serum, dry then wet).</video:description>
@@ -283,17 +292,17 @@
   </url>
   <url>
     <loc>https://toansound.com/services.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://toansound.com/shop.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://toansound.com/contact.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.8</priority>
     <image:image><image:loc>https://toansound.com/assets/img/portrait.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/studio_console.webp</image:loc></image:image>
@@ -301,42 +310,42 @@
   </url>
   <url>
     <loc>https://toansound.com/sound-design.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://toansound.com/mixing.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://toansound.com/sound-for-games.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://toansound.com/sound-for-animation-3d.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://toansound.com/sound-for-ads.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://toansound.com/foley.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://toansound.com/sound-identity.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://toansound.com/music.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.8</priority>
     <image:image><image:loc>https://toansound.com/assets/img/work/changan.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/work/gladiator.webp</image:loc></image:image>
@@ -351,17 +360,17 @@
   </url>
   <url>
     <loc>https://toansound.com/custom-creature-sounds.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://toansound.com/scores.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://toansound.com/scratch-zelda-chest-sound.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.6</priority>
     <video:video>
       <video:thumbnail_loc>https://toansound.com/assets/img/top_zelda.webp</video:thumbnail_loc>
@@ -374,7 +383,7 @@
   </url>
   <url>
     <loc>https://toansound.com/scratch-arcane-jinx-zap-sound.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.6</priority>
     <video:video>
       <video:thumbnail_loc>https://toansound.com/assets/img/top_jinx.webp</video:thumbnail_loc>
@@ -387,7 +396,7 @@
   </url>
   <url>
     <loc>https://toansound.com/scratch-league-of-legends-fiddlesticks-sound.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.6</priority>
     <video:video>
       <video:thumbnail_loc>https://toansound.com/assets/img/top_fiddlesticks.webp</video:thumbnail_loc>
@@ -440,7 +449,7 @@
   </url>
   <url>
     <loc>https://toansound.com/scratch-shin-godzilla-atomic-breath-part-2.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.6</priority>
     <video:video>
       <video:thumbnail_loc>https://toansound.com/assets/img/top_shin_part2.webp</video:thumbnail_loc>
@@ -453,7 +462,7 @@
   </url>
   <url>
     <loc>https://toansound.com/dune.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.6</priority>
     <image:image><image:loc>https://toansound.com/assets/img/top_dune.webp</image:loc></image:image>
     <video:video>
