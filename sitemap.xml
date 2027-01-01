@@ -48,12 +48,13 @@
     <image:image><image:loc>https://toansound.com/assets/img/top_optimus_part2.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_spiderman_hulk.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_fire_force.webp</image:loc></image:image>
+    <image:image><image:loc>https://toansound.com/assets/img/top_synth_faded.webp</image:loc></image:image>
+    <image:image><image:loc>https://toansound.com/assets/img/top_synth_high_on_life.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_synth_it_aint_me_3d.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_synth_innerbloom_3d.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_synth_levels.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_synth_resonance.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_synth_the_veldt.webp</image:loc></image:image>
-    <image:image><image:loc>https://toansound.com/assets/img/top_synth_faded.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_resonance.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_innerbloom.webp</image:loc></image:image>
     <image:image><image:loc>https://toansound.com/assets/img/top_levels.webp</image:loc></image:image>
@@ -179,6 +180,22 @@
       <video:publication_date>2026-12-05T17:25:00+01:00</video:publication_date>
     </video:video>
     <video:video>
+      <video:thumbnail_loc>https://toansound.com/assets/img/top_synth_faded.webp</video:thumbnail_loc>
+      <video:title>Faded by Alan Walker, played on a synth</video:title>
+      <video:description>Music video by Toan Sound: Faded by Alan Walker, rebuilt from scratch in FL Studio and played note by note on an animated synth.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/QSF100aPW-A</video:player_loc>
+      <video:duration>59</video:duration>
+      <video:publication_date>2027-01-01T18:07:00+01:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://toansound.com/assets/img/top_synth_high_on_life.webp</video:thumbnail_loc>
+      <video:title>High on Life by Martin Garrix, played on a synth</video:title>
+      <video:description>Music video by Toan Sound: High on Life by Martin Garrix, rebuilt from scratch in FL Studio and played note by note on an animated synth.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/gN-6v0oVI6s</video:player_loc>
+      <video:duration>48</video:duration>
+      <video:publication_date>2026-12-30T18:15:00+01:00</video:publication_date>
+    </video:video>
+    <video:video>
       <video:thumbnail_loc>https://toansound.com/assets/img/top_synth_it_aint_me_3d.webp</video:thumbnail_loc>
       <video:title>It Ain’t Me by Kygo &amp; Selena Gomez, played on a synth</video:title>
       <video:description>Music video by Toan Sound: It Ain’t Me by Kygo &amp; Selena Gomez, rebuilt from scratch in FL Studio and played note by note on an animated synth.</video:description>
@@ -217,14 +234,6 @@
       <video:player_loc>https://www.youtube-nocookie.com/embed/YStdUUXyMH8</video:player_loc>
       <video:duration>38</video:duration>
       <video:publication_date>2026-12-27T18:00:00+01:00</video:publication_date>
-    </video:video>
-    <video:video>
-      <video:thumbnail_loc>https://toansound.com/assets/img/top_synth_faded.webp</video:thumbnail_loc>
-      <video:title>Faded by Alan Walker, played on a synth</video:title>
-      <video:description>Music video by Toan Sound: Faded by Alan Walker, rebuilt from scratch in FL Studio and played note by note on an animated synth.</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/QSF100aPW-A</video:player_loc>
-      <video:duration>59</video:duration>
-      <video:publication_date>2027-01-01T18:07:00+01:00</video:publication_date>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://toansound.com/assets/img/top_resonance.webp</video:thumbnail_loc>
